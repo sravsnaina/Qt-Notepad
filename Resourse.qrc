@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>Img/copy.png</file>
+        <file>Img/cut.webp</file>
+        <file>Img/info.jpeg</file>
+        <file>Img/new.jpeg</file>
+        <file>Img/open.jpeg</file>
+        <file>Img/paste.jpeg</file>
+        <file>Img/Redo.jpeg</file>
+        <file>Img/save.jpeg</file>
+        <file>Img/Save_As.jpeg</file>
+        <file>Img/undo.jpeg</file>
+    </qresource>
+</RCC>
